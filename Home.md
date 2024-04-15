@@ -4,7 +4,7 @@ The simplest of URL shorteners for self-hosted users. No analytics. No complex i
 
 ## Examples
 
-The screenshots below are from my own installation of BUS: <https://ensl.ee>
+The screenshots below are from my own installation of BUS: <https://shtr.marcioluiz.tec.br>
 
 Some short URLs I have configured:
 
